@@ -5,7 +5,6 @@
   <b>Unity Interactive Simulation & Research Data Collection</b>
   <br>
   Sistem pengelolaan alur simulasi persuasive dan pencatatan aktivitas responden berbasis Unity.
-  <img src="https://youtu.be/slte4sUwEIY" />
 </p>
 
 <p align="center">
@@ -13,6 +12,7 @@
   <img src="https://img.shields.io/badge/Language-C%23-239120?logo=csharp" />
   <img src="https://img.shields.io/badge/Data-CSV-217346?logo=microsoftexcel" />
   <img src="https://img.shields.io/badge/Platform-PC%20%7C%20VR-blue" />
+  [Tonton Video Immersive Learning di YouTube](https://youtu.be/slte4sUwEIY)
 </p>
 
 ---
