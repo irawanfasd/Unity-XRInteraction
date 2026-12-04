@@ -13,6 +13,8 @@
   <img src="https://img.shields.io/badge/Data-CSV-217346?logo=microsoftexcel" />
   <img src="https://img.shields.io/badge/Platform-PC%20%7C%20VR-blue" />
   [Tonton Video Immersive Learning di YouTube](https://youtu.be/slte4sUwEIY)
+  [![Immersive Learning: Belajar dan Berinteraksi dalam Dunia Virtual](https://youtube.com)](https://youtu.be/slte4sUwEIY)
+
 </p>
 
 ---
