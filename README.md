@@ -12,8 +12,8 @@
   <img src="https://img.shields.io/badge/Language-C%23-239120?logo=csharp" />
   <img src="https://img.shields.io/badge/Data-CSV-217346?logo=microsoftexcel" />
   <img src="https://img.shields.io/badge/Platform-PC%20%7C%20VR-blue" />
-  <img src= "[https://img.shields.io/badge/link-YouTube-blue](https://img.shields.io/badge/YouTube)" />
-  (https://youtu.be/slte4sUwEIY)
+  [![YouTube](https://img.shields.io/badge/link-YouTube-blue)](https://youtu.be)
+
 
 </p>
 
