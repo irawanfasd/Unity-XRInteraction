@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Language-C%23-239120?logo=csharp" />
   <img src="https://img.shields.io/badge/Data-CSV-217346?logo=microsoftexcel" />
   <img src="https://img.shields.io/badge/Platform-PC%20%7C%20VR-blue" />
-  https://youtu.be/slte4sUwEIY
+  <img src= "https://img.shields.io/badge/youtube-red" /> https://youtu.be/slte4sUwEIY
 
 
 </p>
