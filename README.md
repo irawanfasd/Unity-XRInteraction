@@ -5,6 +5,7 @@
   <b>Unity Interactive Simulation & Research Data Collection</b>
   <br>
   Sistem pengelolaan alur simulasi persuasive dan pencatatan aktivitas responden berbasis Unity.
+  <img src="https://youtu.be/slte4sUwEIY" />
 </p>
 
 <p align="center">
